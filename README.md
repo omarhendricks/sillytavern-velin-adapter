@@ -2,10 +2,10 @@
 
 Zero-dependency Node.js adapter to use Nano Banana 3, Nano Banana Pro, GPT Image 2.6 ($0.010–$0.037 flat) inside SillyTavern without a local GPU.
 
-It makes [VELIN (72agi.com)](https://72agi.com) look like a local Stable Diffusion WebUI, so SillyTavern's built-in Image Generation extension can use it with zero mods. Flat $0.010–$0.037 per image, pay-per-use, failed generations are free ($0).
+It makes [VELIN (velin.72agi.com)](https://velin.72agi.com) look like a local Stable Diffusion WebUI, so SillyTavern's built-in Image Generation extension can use it with zero mods. Flat $0.010–$0.037 per image, pay-per-use, failed generations are free ($0).
 
-- **Guide:** https://72agi.com/sillytavern-image-api.html
-- **Get an API key:** https://72agi.com
+- **Guide:** https://velin.72agi.com/sillytavern-image-api.html
+- **Get an API key:** https://velin.72agi.com
 - **Requirements:** Node.js 18+ (built-in `fetch`), zero npm dependencies
 
 ## Usage
